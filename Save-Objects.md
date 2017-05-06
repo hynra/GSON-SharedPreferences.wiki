@@ -16,7 +16,7 @@ gsonSharedPreferences.saveObjects(mProfiles);
 
 ## Save from JSON Array
 
-`.saveObjects(jsonArray)`
+`.saveObjects(object, jsonArray)`
 
 Example, `Profile.class` is your object : 
 
@@ -27,7 +27,7 @@ gsonSharedPreferences.saveObjects(new Profile(), jsonArray);
 
 ## Save from JSON Array string
 
-`.saveObjects(jsonArrayString)`
+`.saveObjects(object, jsonArrayString)`
 
 Example `Profile.class` is your object : 
 
