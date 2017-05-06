@@ -18,7 +18,7 @@ gsonSharedPreferences.saveObjects(mProfiles);
 
 `.saveObjects(jsonArray)`
 
-Example, 'Profile.class` is your obejct : 
+Example, `Profile.class` is your object : 
 
 ```java
 jsonArray = new JSONArray(jsonArrayString);
@@ -29,7 +29,7 @@ gsonSharedPreferences.saveObjects(new Profile(), jsonArray);
 
 `.saveObjects(jsonArrayString)`
 
-Example 'Profile.class` is your obejct : 
+Example `Profile.class` is your object : 
 
 - `jsonArrayString` :
 
